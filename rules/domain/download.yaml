@@ -113,6 +113,7 @@ payload:
   - '+.pypi.org'
   - '+.pythonhosted.org'
   - '+.repo.anaconda.com'
+  - 'releases.astral.sh' # uv
 
   # JSR
   - 'npm.jsr.io'
