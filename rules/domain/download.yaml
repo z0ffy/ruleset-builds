@@ -2039,6 +2039,7 @@ payload:
   - 'download.cue.im'
   - 'dl.heycue.io'
   - 'cdn.altstore.io'
+  - 'files.vmpal.com'
 
   # >> Local additions
   - 'storage.googleapis.com'
