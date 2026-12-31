@@ -1860,6 +1860,7 @@ payload:
   - 'ftp1.nluug.nl'
   - 'ftp2.nluug.nl'
   - 'ftp.cse.buffalo.edu'
+  - '+.ftp.acc.umu.se'
   - 'mirror.squ.edu.om'
   - 'mirror.inode.at'
   - '+.artfiles.org'
